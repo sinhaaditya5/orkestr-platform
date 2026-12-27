@@ -1,5 +1,7 @@
 # ORKESTR
 
+![Concept art: a lattice of connected blue and violet nodes](docs/assets/hero.jpg)
+
 **AI-coordinated work. Human-powered execution.**
 
 ORKESTR is an AI-native project execution platform. A business describes the outcome it needs; AI turns that into a
@@ -10,6 +12,8 @@ People do the work.
 > are built yet. Payments will be simulated in the first version.
 
 ## How it will work
+
+![Concept art: a request becomes a checklist, then a team, then a delivery](docs/assets/flow.jpg)
 
 ```mermaid
 flowchart LR
@@ -104,6 +108,8 @@ Details in [docs/DEVELOPMENT_PLAN.md](docs/DEVELOPMENT_PLAN.md).
 [Testing](docs/TESTING_STRATEGY.md) · [Deployment](docs/DEPLOYMENT.md) · [Demo plan](docs/HACKATHON_DEMO.md)
 
 ## Third-party material
+
+The images above are AI-generated concept art (Google Gemini and Google Flow), not product screenshots.
 
 `.opencode/` vendors parts of [ECC](https://github.com/affaan-m/ECC) (MIT),
 [Hallmark](https://github.com/Nutlope/hallmark) (MIT) and [Unslop](https://github.com/heydamir/unslop) by heydamir

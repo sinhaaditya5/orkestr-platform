@@ -34,5 +34,5 @@ AI-native project execution platform. AI coordinates the work; humans execute it
 ## Git
 - One agent writes at a time. See the handoff protocol in `docs/OPENCODE_HANDOFF.md`.
 - Branches: `feat/<phase>-<topic>`, `fix/<topic>`. Small conventional commits. Do not push or merge unless the user asks.
-- Never commit `.env*`, `.local/`, model weights or generated assets.
+- Never commit `.env*`, `.local/`, model weights or generated assets (the README images in `docs/assets/` are the exception).
 - No `Co-Authored-By` trailers for AI tools and no "Generated with ..." lines in commits or PRs.
