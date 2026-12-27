@@ -35,6 +35,17 @@ flowchart LR
 | Quality engine | Requirement checklists, missing-item detection, structured reports |
 | Commercial engine | Quotes, platform fees, milestone records, simulated payment status, invoices |
 
+## 3D asset
+
+![Render of a network hub: a faceted core joined to six spheres](docs/assets/network-hub.png)
+
+[Rotate it in 3D](docs/assets/network-hub.stl) (simplified preview) · [Full GLB](docs/assets/network-hub.glb)
+
+Shape generated with [Hunyuan3D 2.0](https://huggingface.co/spaces/tencent/Hunyuan3D-2) from a hand-drawn concept
+image; the colour in the render is added afterwards. Its
+[licence](https://github.com/Tencent-Hunyuan/Hunyuan3D-2/blob/main/LICENSE) does not allow use or display of outputs
+in the European Union, United Kingdom or South Korea.
+
 ## Stack
 
 Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · shadcn/ui · Three.js with React Three Fiber and Drei ·
