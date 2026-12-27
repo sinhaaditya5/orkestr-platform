@@ -1,0 +1,9 @@
+{
+  "name": "orkestr-agent-tools",
+  "private": true,
+  "description": "Local-only install of the coding agent and model gateway. Deliberately outside the pnpm workspace.",
+  "dependencies": {
+    "@opencode/cli": "2.6.7",
+    "omniroute": "3.8.56"
+  }
+}

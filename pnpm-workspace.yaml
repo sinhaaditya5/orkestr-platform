@@ -1,0 +1,11 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+storeDir: .local/pnpm-store
+cacheDir: .local/pnpm-cache
+allowBuilds:
+  sharp: false
+  unrs-resolver: false
+  supabase: true
+  esbuild: true
+  msw: false

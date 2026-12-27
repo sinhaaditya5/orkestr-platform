@@ -1,0 +1,31 @@
+# secrets
+.env
+.env.*
+!.env.example
+# local tool state: caches, gateway database, gateway secrets, OpenCode data
+.local/
+# dependencies and builds
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+# tests
+test-results/
+playwright-report/
+# model weights and large assets never go in git
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.gguf
+*.onnx
+*.bin
+# agents / OS
+.claude/settings.local.json
+.playwright-mcp/
+.DS_Store
+.vercel/
+supabase/.temp/
