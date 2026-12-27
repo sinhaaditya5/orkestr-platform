@@ -27,6 +27,8 @@ integrated. No weights belong in this repository. Re-read each licence before sh
 - Hardware: about 6 GB VRAM for shape, 16 GB with texture. Lists macOS support; we do not rely on it.
 - Input: image (multi-view variant exists). Output: mesh (GLB). API: ships `api_server.py`; no HF inference provider.
 - Recommendation: do not integrate into a global product without legal advice or geo-restriction.
+- Tried 2026-12-27 on the public HF Space: image-to-shape produced a mesh; texture generation was unavailable there;
+  the text prompt returned an error. This was a manual trial, not an integration.
 
 ## Qwen3-TTS
 - Repo: https://github.com/QwenLM/Qwen3-TTS · HF: `Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice` and 0.6B variants

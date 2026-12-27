@@ -38,5 +38,9 @@ Not allowed: forms, tables, ordinary task management.
 Hallmark comes from `Nutlope/hallmark`; the `mHalo/hallmark-skill` link is an empty fork.
 Skill use: Hallmark when designing a new screen, Unslop when reviewing it. These tokens override either skill's taste.
 
+## Marketing and concept art
+Google Gemini and Google Flow (web apps, manual use) for still images. No API integration. Label concept art as
+such, and never present it as a product screenshot.
+
 ## Not used
 **Astryx** (Meta): built on StyleX, which would add a second styling system. Revisit only if Tailwind is replaced.
